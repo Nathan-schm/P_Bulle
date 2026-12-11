@@ -10,16 +10,16 @@ Lin souhaite maintenant conserver plusieurs informations pour chaque artefact.
 
 Vous allez utiliser :
 
-- les objets littéraux ;
-- la déstructuration ;
-- le spread `...` ;
-- JSON.
+* les objets littéraux ;
+* la déstructuration ;
+* le spread `...` ;
+* JSON.
 
 # Instructions
 
 Complétez les fonctions du fichier `artefacts.js`.
 
-## 1. Créer une fiche d'artefact
+## 1\. Créer une fiche d'artefact
 
 Implémentez :
 
@@ -37,7 +37,7 @@ La fonction retourne un objet contenant exactement :
 }
 ```
 
-## 2. Construire un libellé avec la déstructuration
+## 2\. Construire un libellé avec la déstructuration
 
 Implémentez :
 
@@ -52,7 +52,7 @@ artifactLabel({ id: 1, name: "Orbe", power: 75 })
 // => "Orbe (75)"
 ```
 
-## 3. Augmenter la puissance sans modifier l'original
+## 3\. Augmenter la puissance sans modifier l'original
 
 Implémentez :
 
@@ -69,7 +69,7 @@ upgradeArtifact({ id: 1, name: "Orbe", power: 75 }, 10)
 
 L'objet original ne doit pas être modifié.
 
-## 4. Archiver une fiche
+## 4\. Archiver une fiche
 
 Implémentez :
 
@@ -83,7 +83,7 @@ Retournez un nouvel objet contenant toutes les propriétés existantes et :
 archived: true
 ```
 
-## 5. Convertir une fiche en JSON
+## 5\. Convertir une fiche en JSON
 
 Implémentez :
 
@@ -93,7 +93,7 @@ toJson(artifact)
 
 Utilisez `JSON.stringify()`.
 
-## 6. Recréer une fiche depuis JSON
+## 6\. Recréer une fiche depuis JSON
 
 Implémentez :
 
@@ -103,15 +103,15 @@ fromJson(text)
 
 Utilisez `JSON.parse()`.
 
----
+\---
 
 ### À rechercher si nécessaire
 
-- `JavaScript object literal`
-- `JavaScript object destructuring`
-- `JavaScript spread object`
-- `JSON.stringify`
-- `JSON.parse`
+* `JavaScript object literal`
+* `JavaScript object destructuring`
+* `JavaScript spread object`
+* `JSON.stringify`
+* `JSON.parse`
 
 <details>
 <summary>Aides</summary>
@@ -139,3 +139,4 @@ JSON.parse(...)
 ```
 
 </details>
+

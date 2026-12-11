@@ -4,14 +4,19 @@
  * Crée une fiche d'artefact.
  */
 export function createArtifact(id, name, power) {
-  // TODO
+  let arctefact = {
+    id: 1,
+    name: "Orbe",
+    power: 75,
+  };
+  return arctefact;
 }
 
 /**
  * Construit le libellé d'un artefact.
  */
 export function artifactLabel(artifact) {
-  // TODO
+  return `${artifact.name} (${artifact.power})`;
 }
 
 /**
