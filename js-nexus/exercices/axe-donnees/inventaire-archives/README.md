@@ -12,18 +12,18 @@ Votre mission consiste à remettre en état l'inventaire des artefacts.
 
 Vous allez utiliser :
 
-- les tableaux ;
-- `push()` ;
-- `pop()` ;
-- `splice()` ;
-- `find()` ;
-- quelques méthodes de `string`.
+* les tableaux ;
+* `push()` ;
+* `pop()` ;
+* `splice()` ;
+* `find()` ;
+* quelques méthodes de `string`.
 
 # Instructions
 
 Complétez les fonctions du fichier `inventaire.js`.
 
-## 1. Ajouter un artefact
+## 1\. Ajouter un artefact
 
 Implémentez :
 
@@ -34,11 +34,11 @@ addArtifact(inventory, artifact)
 La fonction ajoute `artifact` à la fin du tableau avec `push()` puis retourne le tableau.
 
 ```javascript
-addArtifact(["clé"], "cristal")
-// => ["clé", "cristal"]
+addArtifact(\["clé"], "cristal")
+// => \["clé", "cristal"]
 ```
 
-## 2. Retirer le dernier artefact
+## 2\. Retirer le dernier artefact
 
 Implémentez :
 
@@ -49,11 +49,11 @@ removeLastArtifact(inventory)
 La fonction utilise `pop()` et retourne l'élément retiré.
 
 ```javascript
-removeLastArtifact(["clé", "cristal"])
+removeLastArtifact(\["clé", "cristal"])
 // => "cristal"
 ```
 
-## 3. Remplacer un artefact
+## 3\. Remplacer un artefact
 
 Implémentez :
 
@@ -66,11 +66,11 @@ Utilisez `splice()` pour remplacer exactement un élément à la position donné
 La fonction retourne le tableau modifié.
 
 ```javascript
-replaceArtifact(["clé", "pierre", "cristal"], 1, "orbe")
-// => ["clé", "orbe", "cristal"]
+replaceArtifact(\["clé", "pierre", "cristal"], 1, "orbe")
+// => \["clé", "orbe", "cristal"]
 ```
 
-## 4. Rechercher un artefact
+## 4\. Rechercher un artefact
 
 Implémentez :
 
@@ -82,7 +82,7 @@ Utilisez `find()` pour retourner le premier élément strictement égal à `name
 
 Si aucun élément n'est trouvé, JavaScript retourne naturellement `undefined`.
 
-## 5. Normaliser un nom
+## 5\. Normaliser un nom
 
 Implémentez :
 
@@ -100,7 +100,7 @@ normalizeArtifactName("  CRISTAL  ")
 // => "cristal"
 ```
 
-## 6. Vérifier un code d'archive
+## 6\. Vérifier un code d'archive
 
 Implémentez :
 
@@ -115,17 +115,17 @@ isArchiveCode("ARC-42")
 // => true
 ```
 
----
+\---
 
 ### À rechercher si nécessaire
 
-- `JavaScript Array push`
-- `JavaScript Array pop`
-- `JavaScript Array splice`
-- `JavaScript Array find`
-- `JavaScript String trim`
-- `JavaScript String toLowerCase`
-- `JavaScript String startsWith`
+* `JavaScript Array push`
+* `JavaScript Array pop`
+* `JavaScript Array splice`
+* `JavaScript Array find`
+* `JavaScript String trim`
+* `JavaScript String toLowerCase`
+* `JavaScript String startsWith`
 
 <details>
 <summary>Aides</summary>
@@ -164,3 +164,4 @@ startsWith()
 ```
 
 </details>
+
