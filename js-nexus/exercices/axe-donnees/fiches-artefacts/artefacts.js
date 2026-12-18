@@ -22,9 +22,7 @@ export function artifactLabel(artifact) {
 /**
  * Crée une copie d'un artefact avec une puissance augmentée.
  */
-export function upgradeArtifact(artifact, bonus) {
-  // TODO
-}
+export function upgradeArtifact(artifact, bonus) {}
 
 /**
  * Crée une copie archivée d'un artefact.
