@@ -4,14 +4,18 @@
  * Crée une promesse immédiatement résolue avec un message.
  */
 export function createSignal(message) {
-  // TODO
+  return Promise.resolve(message);
 }
 
 /**
  * Retourne une valeur après un délai.
  */
 export function delayValue(value, delay) {
-  // TODO
+  return new Promise((resolve) => {
+    setTimeout(() => {
+      resolve(value);
+    }, delay);
+  });
 }
 
 /**
@@ -25,7 +29,7 @@ export function checkTemporalCode(code) {
  * Prépare un message à partir d'un signal asynchrone.
  */
 export function prepareMessage(message) {
-  // TODO
+  return Promise.resolve(message).then((value) => value.trim());
 }
 
 /**
