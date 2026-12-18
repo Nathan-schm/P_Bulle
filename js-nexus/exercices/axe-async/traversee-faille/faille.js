@@ -4,14 +4,15 @@
  * Charge un fragment fourni par une fonction asynchrone.
  */
 export async function loadFragment(loader) {
-  // TODO
+  return await loader();
 }
 
 /**
  * Charge un fragment et construit son message de statut.
  */
 export async function fragmentStatus(loader) {
-  // TODO
+  const fragment = await loader();
+  return `${fragment} chargé`;
 }
 
 /**
